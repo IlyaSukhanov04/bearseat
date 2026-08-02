@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.aws-sam/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# sam deploy --guided writes the webhook URL in here
+samconfig.toml

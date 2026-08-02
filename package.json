@@ -1,0 +1,43 @@
+{
+  "name": "bearseat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Conflict-free timetables and open-seat alerts for University of Alberta students",
+  "license": "MIT",
+  "author": "Ilya Sukhanov",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "campus:build": "node scripts/build-walk-data.mjs",
+    "campus:matrix": "tsx scripts/print-matrix.ts",
+    "watch:mock": "tsx aws/local/mock-run.ts",
+    "watch:import": "tsx aws/scripts/import-watchlist.ts",
+    "lambda:build": "esbuild aws/src/handler.ts --bundle --platform=node --target=node22 --format=cjs --minify --external:@aws-sdk/* --outfile=aws/dist/handler.js"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1195.0",
+    "@aws-sdk/client-sns": "^3.1195.0",
+    "@aws-sdk/lib-dynamodb": "^3.1195.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
