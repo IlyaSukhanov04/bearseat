@@ -1,0 +1,430 @@
+{
+  "source": "OpenStreetMap contributors, ODbL",
+  "buildings": {
+    "CSC": {
+      "lat": 53.5268,
+      "lon": -113.52711
+    },
+    "ETLC": {
+      "lat": 53.52738,
+      "lon": -113.52912
+    },
+    "CAB": {
+      "lat": 53.52656,
+      "lon": -113.52478
+    },
+    "CCIS": {
+      "lat": 53.5282,
+      "lon": -113.52574
+    },
+    "TORY": {
+      "lat": 53.52796,
+      "lon": -113.52206
+    },
+    "ECHA": {
+      "lat": 53.52151,
+      "lon": -113.52648
+    },
+    "BUS": {
+      "lat": 53.52743,
+      "lon": -113.52194
+    },
+    "SAB": {
+      "lat": 53.52564,
+      "lon": -113.52445
+    },
+    "NREF": {
+      "lat": 53.52657,
+      "lon": -113.52957
+    },
+    "DICE": {
+      "lat": 53.5282,
+      "lon": -113.52953
+    },
+    "HUM": {
+      "lat": 53.52701,
+      "lon": -113.51957
+    },
+    "ESB": {
+      "lat": 53.52811,
+      "lon": -113.5235
+    },
+    "ATH": {
+      "lat": 53.5267,
+      "lon": -113.52656
+    },
+    "SUB": {
+      "lat": 53.52528,
+      "lon": -113.52713
+    },
+    "AGFOR": {
+      "lat": 53.52613,
+      "lon": -113.52803
+    },
+    "GSB": {
+      "lat": 53.526,
+      "lon": -113.52944
+    },
+    "MECE": {
+      "lat": 53.52773,
+      "lon": -113.52789
+    },
+    "CME": {
+      "lat": 53.52799,
+      "lon": -113.52955
+    },
+    "CAM": {
+      "lat": 53.5268,
+      "lon": -113.52374
+    },
+    "CHEM": {
+      "lat": 53.52741,
+      "lon": -113.52464
+    },
+    "HUB": {
+      "lat": 53.52623,
+      "lon": -113.52049
+    },
+    "UCOMM": {
+      "lat": 53.52543,
+      "lon": -113.52336
+    }
+  },
+  "outdoor": {
+    "CSC-ETLC": 165,
+    "CSC-CAB": 162,
+    "CSC-CCIS": 213,
+    "CSC-TORY": 454,
+    "CSC-ECHA": 663,
+    "CSC-BUS": 433,
+    "CSC-SAB": 252,
+    "CSC-NREF": 176,
+    "CSC-DICE": 300,
+    "CSC-HUM": 571,
+    "CSC-ESB": 388,
+    "CSC-ATH": 38,
+    "CSC-SUB": 194,
+    "CSC-AGFOR": 100,
+    "CSC-GSB": 238,
+    "CSC-MECE": 155,
+    "CSC-CME": 267,
+    "CSC-CAM": 309,
+    "CSC-CHEM": 195,
+    "CSC-HUB": 488,
+    "CSC-UCOMM": 358,
+    "ETLC-CAB": 323,
+    "ETLC-CCIS": 263,
+    "ETLC-TORY": 561,
+    "ETLC-ECHA": 811,
+    "ETLC-BUS": 594,
+    "ETLC-SAB": 400,
+    "ETLC-NREF": 123,
+    "ETLC-DICE": 151,
+    "ETLC-HUM": 718,
+    "ETLC-ESB": 459,
+    "ETLC-ATH": 214,
+    "ETLC-SUB": 303,
+    "ETLC-AGFOR": 167,
+    "ETLC-GSB": 185,
+    "ETLC-MECE": 91,
+    "ETLC-CME": 77,
+    "ETLC-CAM": 456,
+    "ETLC-CHEM": 319,
+    "ETLC-HUB": 635,
+    "ETLC-UCOMM": 505,
+    "CAB-CCIS": 218,
+    "CAB-TORY": 265,
+    "CAB-ECHA": 636,
+    "CAB-BUS": 238,
+    "CAB-SAB": 144,
+    "CAB-NREF": 372,
+    "CAB-DICE": 435,
+    "CAB-HUM": 394,
+    "CAB-ESB": 251,
+    "CAB-ATH": 124,
+    "CAB-SUB": 222,
+    "CAB-AGFOR": 242,
+    "CAB-GSB": 378,
+    "CAB-MECE": 285,
+    "CAB-CME": 424,
+    "CAB-CAM": 74,
+    "CAB-CHEM": 96,
+    "CAB-HUB": 311,
+    "CAB-UCOMM": 181,
+    "CCIS-TORY": 249,
+    "CCIS-ECHA": 789,
+    "CCIS-BUS": 302,
+    "CCIS-SAB": 337,
+    "CCIS-NREF": 348,
+    "CCIS-DICE": 281,
+    "CCIS-HUM": 496,
+    "CCIS-ESB": 148,
+    "CCIS-ATH": 186,
+    "CCIS-SUB": 374,
+    "CCIS-AGFOR": 303,
+    "CCIS-GSB": 410,
+    "CCIS-MECE": 158,
+    "CCIS-CME": 280,
+    "CCIS-CAM": 239,
+    "CCIS-CHEM": 121,
+    "CCIS-HUB": 471,
+    "CCIS-UCOMM": 443,
+    "TORY-ECHA": 948,
+    "TORY-BUS": 71,
+    "TORY-SAB": 395,
+    "TORY-NREF": 645,
+    "TORY-DICE": 579,
+    "TORY-HUM": 211,
+    "TORY-ESB": 97,
+    "TORY-ATH": 416,
+    "TORY-SUB": 534,
+    "TORY-AGFOR": 538,
+    "TORY-GSB": 674,
+    "TORY-MECE": 455,
+    "TORY-CME": 579,
+    "TORY-CAM": 185,
+    "TORY-CHEM": 213,
+    "TORY-HUB": 227,
+    "TORY-UCOMM": 354,
+    "ECHA-BUS": 848,
+    "ECHA-SAB": 513,
+    "ECHA-NREF": 817,
+    "ECHA-DICE": 948,
+    "ECHA-HUM": 918,
+    "ECHA-ESB": 919,
+    "ECHA-ATH": 618,
+    "ECHA-SUB": 478,
+    "ECHA-AGFOR": 628,
+    "ECHA-GSB": 677,
+    "ECHA-MECE": 817,
+    "ECHA-CME": 912,
+    "ECHA-CAM": 731,
+    "ECHA-CHEM": 731,
+    "ECHA-HUB": 774,
+    "ECHA-UCOMM": 545,
+    "BUS-SAB": 321,
+    "BUS-NREF": 645,
+    "BUS-DICE": 638,
+    "BUS-HUM": 168,
+    "BUS-ESB": 160,
+    "BUS-ATH": 395,
+    "BUS-SUB": 496,
+    "BUS-AGFOR": 515,
+    "BUS-GSB": 652,
+    "BUS-MECE": 507,
+    "BUS-CME": 638,
+    "BUS-CAM": 146,
+    "BUS-CHEM": 192,
+    "BUS-HUB": 174,
+    "BUS-UCOMM": 265,
+    "SAB-NREF": 410,
+    "SAB-DICE": 537,
+    "SAB-HUM": 391,
+    "SAB-ESB": 387,
+    "SAB-ATH": 207,
+    "SAB-SUB": 187,
+    "SAB-AGFOR": 281,
+    "SAB-GSB": 385,
+    "SAB-MECE": 386,
+    "SAB-CME": 501,
+    "SAB-CAM": 183,
+    "SAB-CHEM": 239,
+    "SAB-HUB": 308,
+    "SAB-UCOMM": 97,
+    "NREF-DICE": 278,
+    "NREF-HUM": 729,
+    "NREF-ESB": 544,
+    "NREF-ATH": 247,
+    "NREF-SUB": 306,
+    "NREF-AGFOR": 170,
+    "NREF-GSB": 89,
+    "NREF-MECE": 193,
+    "NREF-CME": 247,
+    "NREF-CAM": 467,
+    "NREF-CHEM": 376,
+    "NREF-HUB": 646,
+    "NREF-UCOMM": 516,
+    "DICE-HUM": 818,
+    "DICE-ESB": 464,
+    "DICE-ATH": 335,
+    "DICE-SUB": 442,
+    "DICE-AGFOR": 343,
+    "DICE-GSB": 363,
+    "DICE-MECE": 135,
+    "DICE-CME": 25,
+    "DICE-CAM": 558,
+    "DICE-CHEM": 408,
+    "DICE-HUB": 772,
+    "DICE-UCOMM": 642,
+    "HUM-ESB": 354,
+    "HUM-ATH": 526,
+    "HUM-SUB": 580,
+    "HUM-AGFOR": 600,
+    "HUM-GSB": 736,
+    "HUM-MECE": 686,
+    "HUM-CME": 818,
+    "HUM-CAM": 321,
+    "HUM-CHEM": 371,
+    "HUM-HUB": 116,
+    "HUM-UCOMM": 335,
+    "ESB-ATH": 362,
+    "ESB-SUB": 505,
+    "ESB-AGFOR": 490,
+    "ESB-GSB": 606,
+    "ESB-MECE": 354,
+    "ESB-CME": 463,
+    "ESB-CAM": 203,
+    "ESB-CHEM": 125,
+    "ESB-HUB": 352,
+    "ESB-UCOMM": 387,
+    "ATH-SUB": 175,
+    "ATH-AGFOR": 145,
+    "ATH-GSB": 281,
+    "ATH-MECE": 176,
+    "ATH-CME": 314,
+    "ATH-CAM": 263,
+    "ATH-CHEM": 168,
+    "ATH-HUB": 443,
+    "ATH-UCOMM": 313,
+    "SUB-AGFOR": 113,
+    "SUB-GSB": 192,
+    "SUB-MECE": 331,
+    "SUB-CME": 406,
+    "SUB-CAM": 317,
+    "SUB-CHEM": 317,
+    "SUB-HUB": 497,
+    "SUB-UCOMM": 272,
+    "AGFOR-GSB": 98,
+    "AGFOR-MECE": 232,
+    "AGFOR-CME": 307,
+    "AGFOR-CAM": 337,
+    "AGFOR-CHEM": 302,
+    "AGFOR-HUB": 516,
+    "AGFOR-UCOMM": 386,
+    "GSB-MECE": 255,
+    "GSB-CME": 327,
+    "GSB-CAM": 473,
+    "GSB-CHEM": 438,
+    "GSB-HUB": 653,
+    "GSB-UCOMM": 497,
+    "MECE-CME": 132,
+    "MECE-CAM": 426,
+    "MECE-CHEM": 276,
+    "MECE-HUB": 622,
+    "MECE-UCOMM": 492,
+    "CME-CAM": 557,
+    "CME-CHEM": 407,
+    "CME-HUB": 737,
+    "CME-UCOMM": 607,
+    "CAM-CHEM": 101,
+    "CAM-HUB": 270,
+    "CAM-UCOMM": 202,
+    "CHEM-HUB": 343,
+    "CHEM-UCOMM": 272,
+    "HUB-UCOMM": 252
+  },
+  "indoor": [
+    {
+      "from": "AGFOR",
+      "to": "GSB",
+      "metres": 95,
+      "kind": "pedway"
+    },
+    {
+      "from": "AGFOR",
+      "to": "SUB",
+      "metres": 122,
+      "kind": "pedway"
+    },
+    {
+      "from": "BUS",
+      "to": "HUB",
+      "metres": 230,
+      "kind": "pedway"
+    },
+    {
+      "from": "CAB",
+      "to": "CAM",
+      "metres": 79,
+      "kind": "pedway"
+    },
+    {
+      "from": "CAB",
+      "to": "CHEM",
+      "metres": 94,
+      "kind": "shared wall"
+    },
+    {
+      "from": "CHEM",
+      "to": "CCIS",
+      "metres": 114,
+      "kind": "shared wall"
+    },
+    {
+      "from": "CME",
+      "to": "DICE",
+      "metres": 24,
+      "kind": "shared wall"
+    },
+    {
+      "from": "CSC",
+      "to": "ATH",
+      "metres": 38,
+      "kind": "shared wall"
+    },
+    {
+      "from": "ESB",
+      "to": "CCIS",
+      "metres": 149,
+      "kind": "pedway"
+    },
+    {
+      "from": "ETLC",
+      "to": "CME",
+      "metres": 78,
+      "kind": "pedway"
+    },
+    {
+      "from": "GSB",
+      "to": "NREF",
+      "metres": 79,
+      "kind": "pedway"
+    },
+    {
+      "from": "HUB",
+      "to": "HUM",
+      "metres": 200,
+      "kind": "pedway"
+    },
+    {
+      "from": "MECE",
+      "to": "CME",
+      "metres": 136,
+      "kind": "pedway"
+    },
+    {
+      "from": "MECE",
+      "to": "ETLC",
+      "metres": 92,
+      "kind": "pedway"
+    },
+    {
+      "from": "NREF",
+      "to": "ETLC",
+      "metres": 109,
+      "kind": "pedway"
+    },
+    {
+      "from": "SAB",
+      "to": "UCOMM",
+      "metres": 76,
+      "kind": "shared wall"
+    },
+    {
+      "from": "TORY",
+      "to": "BUS",
+      "metres": 59,
+      "kind": "shared wall"
+    }
+  ]
+}
