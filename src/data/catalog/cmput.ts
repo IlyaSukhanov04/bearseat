@@ -19,7 +19,7 @@ export const CMPUT = [
     LAB D01 | M 17:00-19:50    | CSC 1-59    | 18/30
     LAB D02 | T 17:00-19:50    | CSC 1-59    | 21/30
     LAB D03 | R 9:30-12:20     | CSC 1-53    | 29/30
-    LAB D04 | F 13:00-15:50    | CSC 1-53    | 16/30
+    LAB D04 | F 13:00-15:50    | CSC 1-60    | 16/30
   `),
   course('CMPUT 201', 'Practical Programming Methodology', 3, `
     LEC A1  | TR 9:30-10:50    | CCIS 1-140  | 150/150
@@ -69,8 +69,8 @@ export const CMPUT = [
   course('CMPUT 301', 'Introduction to Software Engineering', 3, `
     LEC A1  | MWF 11:00-11:50  | ETLC 1-007  | 147/160
     LAB D01 | T 14:00-16:50    | CSC 1-59    | 24/24
-    LAB D02 | W 17:00-19:50    | CSC 1-59    | 20/24
-    LAB D03 | R 14:00-16:50    | CSC 1-59    | 23/24
+    LAB D02 | W 17:00-19:50    | CSC 1-60    | 20/24
+    LAB D03 | R 14:00-16:50    | CSC 1-60    | 23/24
     LAB D04 | F 14:00-16:50    | CSC 1-59    | 13/24
     LAB D05 | M 14:00-16:50    | CSC 1-59    | 22/24
   `),
@@ -95,8 +95,8 @@ export const CMPUT = [
     LEC B1  | MWF 10:00-10:50  | CSC B-2     | 80/80
     LAB H01 | M 17:00-19:50    | CSC 2-19    | 18/28
     LAB H02 | W 17:00-19:50    | CSC 2-19    | 27/28
-    LAB H03 | F 13:00-15:50    | CSC 1-59    | 14/28
-    LAB H04 | R 12:30-15:20    | CSC 2-19    | 28/28
+    LAB H03 | F 13:00-15:50    | ETLC 5-005  | 14/28
+    LAB H04 | R 12:30-15:20    | ETLC 5-005  | 28/28
   `),
   course('CMPUT 401', 'Software Process and Product Management', 3, `
     LEC A1  | TR 17:00-18:20   | ETLC 1-003  | 62/72
