@@ -18,6 +18,8 @@
 
 * {
   box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
 }
 
 body {
@@ -75,11 +77,13 @@ button {
 }
 
 .button {
+  display: inline-block;
   background: var(--raised);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 0.4rem 0.8rem;
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .button:hover {
@@ -331,16 +335,14 @@ button {
 }
 
 .schedules {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
   gap: 0.5rem;
-  overflow-x: auto;
-  padding: 3px;
-  margin: -3px;
 }
 
 .schedules button {
   display: grid;
-  width: 9.6rem;
+  width: 100%;
   padding: 0.55rem 0.8rem;
   background: var(--panel);
   border: 1px solid var(--line);
@@ -478,4 +480,87 @@ tr:first-child > * {
   .details {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* Watchlist and matrix */
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.button:disabled:hover {
+  border-color: var(--line);
+}
+
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.spaced {
+  margin-top: 0.7rem;
+}
+
+.watch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.watch input {
+  accent-color: var(--green);
+}
+
+summary {
+  cursor: pointer;
+}
+
+summary h2 {
+  display: inline;
+}
+
+details[open] summary {
+  margin-bottom: 0.4rem;
+}
+
+.matrix-scroll {
+  overflow-x: auto;
+  margin-bottom: 0.6rem;
+}
+
+.matrix {
+  border-spacing: 2px;
+  border-collapse: separate;
+}
+
+.matrix th,
+.matrix td {
+  min-width: 2.6rem;
+  padding: 0.3rem;
+  border: 0;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.matrix td[style] {
+  border-radius: 4px;
+  background: color-mix(in oklab, #5e3a10 var(--heat), #14382a);
+}
+
+.file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.file-input:focus-visible + .button {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
