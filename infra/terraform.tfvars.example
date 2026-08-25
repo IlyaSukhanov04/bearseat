@@ -1,0 +1,3 @@
+snapshot_url        = "https://example.com/bearseat/snapshot.json"
+discord_webhook_url = "https://discord.com/api/webhooks/..."
+alert_email         = ""

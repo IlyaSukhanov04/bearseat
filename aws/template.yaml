@@ -1,0 +1,99 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: bearseat seat watcher. Checks for open seats every 5 minutes.
+
+Parameters:
+  SnapshotUrl:
+    Type: String
+    AllowedPattern: https://.+
+    ConstraintDescription: must be an https:// URL
+    Description: Where to download the section snapshot (see docs/snapshot-format.md)
+  DiscordWebhookUrl:
+    Type: String
+    Default: ''
+    NoEcho: true
+    Description: Discord webhook for alerts. Leave empty to only use email.
+  AlertEmail:
+    Type: String
+    Default: ''
+    Description: Email address for SNS alerts. Leave empty to only use Discord.
+
+Rules:
+  SomewhereToSendAlerts:
+    Assertions:
+      - Assert: !Or
+          - !Not [!Equals [!Ref DiscordWebhookUrl, '']]
+          - !Not [!Equals [!Ref AlertEmail, '']]
+        AssertDescription: Set DiscordWebhookUrl, AlertEmail, or both
+
+Conditions:
+  UseEmail: !Not [!Equals [!Ref AlertEmail, '']]
+
+Resources:
+  Watches:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: term, AttributeType: S }
+        - { AttributeName: seat, AttributeType: S }
+      KeySchema:
+        - { AttributeName: term, KeyType: HASH }
+        - { AttributeName: seat, KeyType: RANGE }
+
+  AlertTopic:
+    Type: AWS::SNS::Topic
+    Condition: UseEmail
+    Properties:
+      Subscription:
+        - { Protocol: email, Endpoint: !Ref AlertEmail }
+
+  Watcher:
+    Type: AWS::Serverless::Function
+    Properties:
+      Description: Alerts when a watched section has a free seat
+      CodeUri: dist/
+      Handler: handler.handler
+      Runtime: nodejs22.x
+      Architectures: [arm64]
+      MemorySize: 256
+      Timeout: 60
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref Watches
+          SNAPSHOT_URL: !Ref SnapshotUrl
+          DISCORD_WEBHOOK_URL: !Ref DiscordWebhookUrl
+          SNS_TOPIC_ARN: !If [UseEmail, !Ref AlertTopic, '']
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            - Effect: Allow
+              Action: [dynamodb:Scan, dynamodb:UpdateItem]
+              Resource: !GetAtt Watches.Arn
+            - !If
+              - UseEmail
+              - Effect: Allow
+                Action: sns:Publish
+                Resource: !Ref AlertTopic
+              - !Ref AWS::NoValue
+      # The next check is 5 minutes away, so there's no point retrying a failed one.
+      EventInvokeConfig:
+        MaximumRetryAttempts: 0
+      Events:
+        EveryFiveMinutes:
+          Type: Schedule
+          Properties:
+            Schedule: rate(5 minutes)
+
+  WatcherLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${Watcher}
+      RetentionInDays: 14
+
+Outputs:
+  TableName:
+    Description: Pass this to npm run watch:import
+    Value: !Ref Watches
+  FunctionName:
+    Value: !Ref Watcher
